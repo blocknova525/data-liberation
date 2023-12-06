@@ -1,4 +1,4 @@
-# Squarespace to WordPress Migration Guide
+# Squarespace to WordPress
 
 🚧 **This Guide is a Work in Progress! We Need Your Help!** 🚧
 
